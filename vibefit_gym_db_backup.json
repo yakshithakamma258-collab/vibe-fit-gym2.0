@@ -1,0 +1,198 @@
+{
+  "users": [
+    {
+      "_id": "ObjectId(\"60e42adf\")",
+      "name": "Kamma yakshitha",
+      "email": "yakshitha@gmail.com",
+      "password": "kamma",
+      "streakDays": 0,
+      "caloriesBurned": 0,
+      "age": 25,
+      "weight": 150,
+      "height": 170,
+      "gender": "Not specified",
+      "fitnessGoals": [
+        "Custom"
+      ],
+      "createdAt": "2026-05-25T08:04:54.730Z",
+      "avatar": "https://i.pravatar.cc/150?u=60e42adf",
+      "role": "admin",
+      "notificationsEnabled": true,
+      "biometricLogin": false,
+      "syncHealth": false
+    },
+    {
+      "_id": "ObjectId(\"60e5f1cf0ba9fc\")",
+      "name": "chotu",
+      "email": "chotu@gmail.com",
+      "password": "password",
+      "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&q=80&w=200&h=200",
+      "streakDays": 1,
+      "caloriesBurned": 150,
+      "age": 25,
+      "weight": 150,
+      "height": 175,
+      "gender": "Female",
+      "fitnessGoals": [
+        "General Fitness",
+        "Build Endurance"
+      ],
+      "createdAt": "2026-05-24T17:28:44.876Z",
+      "role": "member"
+    },
+    {
+      "_id": "ObjectId(\"60e5f2273682f4\")",
+      "name": "pnky",
+      "email": "pinky@gmailcom",
+      "password": "option",
+      "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&q=80&w=200&h=200",
+      "streakDays": 2,
+      "caloriesBurned": 150,
+      "age": 26,
+      "weight": 60,
+      "height": 156,
+      "gender": "Female",
+      "fitnessGoals": [
+        "Weight Loss",
+        "Strength Training",
+        "Muscle Gain",
+        "Yoga & Flexibility"
+      ],
+      "createdAt": "2026-05-24T17:38:52.879Z",
+      "role": "member"
+    },
+    {
+      "_id": "ObjectId(\"60e5f59546eb6\")",
+      "name": "srinivas kamma",
+      "email": "kamma@gmail.com",
+      "password": "srinu",
+      "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&q=80&w=200&h=200",
+      "streakDays": 4,
+      "caloriesBurned": 500,
+      "age": 50,
+      "weight": 87,
+      "height": 188,
+      "gender": "Male",
+      "fitnessGoals": [
+        "Weight Loss",
+        "Strength Training",
+        "Yoga & Flexibility"
+      ],
+      "createdAt": "2026-05-25T09:22:06.846Z",
+      "role": "member",
+      "notificationsEnabled": true,
+      "biometricLogin": true,
+      "syncHealth": false
+    },
+    {
+      "_id": "ObjectId(\"60e5b060\")",
+      "name": "Alex Fitness Expert",
+      "email": "alex.pro@gmail.com",
+      "password": "alexpassword",
+      "streakDays": 14,
+      "caloriesBurned": 4200,
+      "age": 28,
+      "weight": 165,
+      "height": 180,
+      "gender": "Male",
+      "fitnessGoals": [
+        "Strength Training"
+      ],
+      "createdAt": "2026-05-26T14:47:43.787Z"
+    }
+  ],
+  "trainers": [
+    {
+      "id": "trainer_1779715661544",
+      "name": "sprint interval",
+      "intensity": "INTENSE",
+      "time": "4:00PM-5:30PM",
+      "duration": "90 mins",
+      "trainerName": "manas",
+      "trainerAvatar": "https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&q=80&w=200&h=200",
+      "category": "HIIT",
+      "slotsLeft": 10,
+      "totalSlots": 10
+    },
+    {
+      "id": "trainer_1779715432956",
+      "name": "life lift",
+      "intensity": "INTENSE",
+      "time": "6:00PM-7:00PM",
+      "duration": "120 mins",
+      "trainerName": "amar",
+      "trainerAvatar": "https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&q=80&w=200&h=200",
+      "category": "Strength",
+      "slotsLeft": 9,
+      "totalSlots": 10
+    },
+    {
+      "id": "trainer_1779702199733",
+      "name": "yoga",
+      "intensity": "INTENSE",
+      "time": "7:00AM-9:00AM",
+      "duration": "60 mins",
+      "trainerName": "satya",
+      "trainerAvatar": "https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&q=80&w=200&h=200",
+      "category": "Yoga",
+      "slotsLeft": 10,
+      "totalSlots": 10
+    }
+  ],
+  "bookings": [
+    {
+      "_id": "ObjectId(\"60f4d64a88437\")",
+      "bookingId": "booking_1779715879493",
+      "userEmail": "kamma@gmail.com",
+      "className": "life lift",
+      "date": "Thursday, Oct 15",
+      "time": "6:00PM-7:00PM",
+      "trainerName": "amar",
+      "status": "Upcoming",
+      "timestamp": "May 25, 2026, 19:01",
+      "intensity": "INTENSE"
+    },
+    {
+      "_id": "ObjectId(\"60f4d172221202\")",
+      "bookingId": "booking_1779702302283",
+      "userEmail": "kamma@gmail.com",
+      "className": "yoga",
+      "date": "Thursday, Oct 15",
+      "time": "7:00AM-9:00AM",
+      "trainerName": "satya",
+      "status": "Upcoming",
+      "timestamp": "May 25, 2026, 15:15",
+      "intensity": "INTENSE"
+    },
+    {
+      "_id": "ObjectId(\"60f4d1bc22cd82\")",
+      "bookingId": "booking_1779644347986",
+      "userEmail": "pinky@gmailcom",
+      "className": "Ashtanga Restore",
+      "date": "Thursday, Oct 15",
+      "time": "4:30 PM - 5:30 PM",
+      "trainerName": "Elena Rostova",
+      "status": "Upcoming",
+      "timestamp": "May 24, 2026, 23:09",
+      "intensity": "ZEN FLOW"
+    }
+  ],
+  "userProfile": {
+    "name": "Kamma yakshitha",
+    "email": "yakshitha@gmail.com",
+    "avatar": "https://i.pravatar.cc/150?u=60e42adf",
+    "streakDays": 0,
+    "caloriesBurned": 0,
+    "age": 25,
+    "weight": 150,
+    "height": 170,
+    "gender": "Not specified",
+    "fitnessGoals": [
+      "Custom"
+    ],
+    "notificationsEnabled": true,
+    "biometricLogin": false,
+    "syncHealth": false,
+    "role": "admin"
+  }
+}
